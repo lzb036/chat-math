@@ -1,0 +1,53 @@
+/* 代码块样式 */
+pre {
+    background-color: #f5f5f5; /* 背景颜色 */
+    padding: 1rem;
+    overflow-x: auto; /* 水平滚动条 */
+    border-radius: 4px;
+    position: relative; /* 添加相对定位 */
+  }
+
+/* 按钮默认透明度 */
+.custom-copy-btn {
+  opacity: 0.3;
+}
+
+/* 悬停时显示按钮 */
+pre:hover .custom-copy-btn {
+  opacity: 1 !important;
+}
+
+/* 调整代码内容边距 */
+pre code {
+  display: block;
+  padding: 1em !important;
+  overflow-x: auto;
+}
+/* 添加过渡动画 */
+.custom-copy-btn {
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out !important;
+}
+
+pre:hover .custom-copy-btn,
+pre:focus-within .custom-copy-btn {
+  opacity: 1 !important;
+}
+
+/* 确保代码块保持层级 */
+pre {
+  position: relative !important;
+  z-index: 0;
+}
+
+/* 防止按钮闪动 */
+.custom-copy-wrapper {
+  pointer-events: none;
+}
+
+.custom-copy-wrapper > * {
+  pointer-events: auto;
+}
+
+
+  

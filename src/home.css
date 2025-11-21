@@ -1,0 +1,34 @@
+.scrollable-list::-webkit-scrollbar {
+    width: 5px;
+  }
+  
+  .scrollable-list::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  
+  .scrollable-list::-webkit-scrollbar-thumb {
+    background: rgba(0, 0, 0, 0.1);
+    border-radius: 2px;
+  }
+  
+  .scrollable-list::-webkit-scrollbar-thumb:hover {
+    background: rgba(0, 0, 0, 0.2);
+  }
+  
+  .scrollable-list {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(0, 0, 0, 0.1) transparent;
+    -ms-overflow-style: -ms-autohiding-scrollbar;
+  }
+
+  .clickable-item {
+    transition: transform 0.2s, background-color 0.2s;
+  }
+  
+  .clickable-item:active {
+    transform: scale(0.95);
+    background-color: rgba(0, 0, 0, 0.1);
+  }
+  
+  
+  

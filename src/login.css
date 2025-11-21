@@ -1,0 +1,28 @@
+.main {
+    height: 100%;
+    width: 100%;
+    background-image: radial-gradient(circle, #fce4ec 20%, #87CEFA 80%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 25%;
+    height: 40%;
+    background: white;
+    border-radius: 20px;
+}
+
+.head{
+    width: 30%;
+    width: 30%;
+    border-radius: 50%;
+    margin-top: 30px;
+}
+
+
